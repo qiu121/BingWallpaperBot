@@ -1,5 +1,5 @@
-# 🔖班夫的美景
+# 🔖最长之夜的金色光芒
 
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> 📝梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+> 📝七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
