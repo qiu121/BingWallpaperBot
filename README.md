@@ -1,5 +1,5 @@
-# 🔖披上璀璨灯饰
+# 🔖圣诞节前夜
 
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> 📝穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+> 📝圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
