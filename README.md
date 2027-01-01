@@ -1,5 +1,5 @@
-# 🔖再见，2026！
+# 🔖新年小憩
 
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
 
-> 📝跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+> 📝在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
